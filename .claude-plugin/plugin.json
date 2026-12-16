@@ -14,5 +14,6 @@
     "motivation"
   ],
   "repository": "https://github.com/vwattelle-max/review-workout",
-  "homepage": "https://github.com/vwattelle-max/review-workout"
+  "homepage": "https://github.com/vwattelle-max/review-workout",
+  "license": "MIT"
 }

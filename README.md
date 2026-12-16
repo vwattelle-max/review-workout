@@ -37,3 +37,7 @@ Sans marketplace : copier les dossiers `skills/review-workout/` et `skills/doc-w
 - Claude ne modifie jamais le code relu et ne cache jamais un vrai problème au-delà du niveau en cours.
 - Les points servent au relecteur seul : pas de classement, pas d'évaluation.
 - « mode normal » rend une revue classique à tout moment.
+
+## Licence
+
+MIT, voir [LICENSE](LICENSE).
