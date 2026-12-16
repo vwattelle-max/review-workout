@@ -25,12 +25,7 @@ Aussi : formats sans jeu (guidé, explique-moi, checklist), **mode coup de mou**
 
 ## Installation
 
-```bash
-claude plugin marketplace add vwattelle-max/review-workout
-claude plugin install review-workout@review-workout-marketplace
-```
-
-Sans marketplace : copier les dossiers `skills/review-workout/` et `skills/doc-workout/` dans `~/.claude/skills/`.
+Ajoutez « Review Workout » depuis l'annuaire de plugins de Claude.
 
 ## Principes
 

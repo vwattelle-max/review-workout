@@ -1,7 +1,7 @@
 {
   "name": "review-workout",
   "displayName": "Review Workout",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Transforme la relecture de code et de documents en séance d'entraînement : niveaux, pari, duel contre Claude, approches qui se renouvellent, mode coup de mou.",
   "author": {
     "name": "Valérie Wattelle",

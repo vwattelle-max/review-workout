@@ -149,5 +149,4 @@ Niveau supérieur après environ 10 séances avec plus de la moitié de paris ju
 - **Couleurs** : 🟥 🟧 🟩 pour le risque, ✅ 🏆 💡 pour le duel.
 - **Schéma** : Mermaid quand le document décrit un processus ou des responsabilités (qui fait quoi) : souvent, dessiner révèle le trou.
 - **Page récap** : à la demande, fichier HTML autonome (carte, remarques, avant/après).
-- **Audio** : à la demande, si un shell est disponible, lis le résumé d'une minute avec la synthèse vocale locale (`say` sur macOS, `espeak` sur Linux, `System.Speech` en PowerShell sur Windows). Écouter un texte est aussi un bon moyen d'entendre ses phrases trop longues. Sinon, dis-le en une ligne.
 - Pas de vidéo.

@@ -152,7 +152,6 @@ Passe au niveau supérieur après environ 10 séances avec plus de la moitié de
 - **Couleurs** : 🟥 🟧 🟩 pour le risque, ✅ 🏆 💡 pour le duel. Toujours, c'est lisible partout.
 - **Schéma** : Mermaid pour un flux ou une séquence de plus de 3 étapes.
 - **Page récap** : à la demande, génère un fichier HTML autonome (carte des risques, niveaux, remarques) et propose de l'ouvrir dans le navigateur.
-- **Audio** : à la demande, si un shell est disponible, lis le résumé d'une minute avec la synthèse vocale locale : `say` (macOS), `espeak` (Linux), ou `Add-Type -AssemblyName System.Speech; (New-Object System.Speech.Synthesis.SpeechSynthesizer).Speak("...")` (Windows PowerShell). Si rien n'est disponible, dis-le en une ligne et continue.
 - Pas de vidéo.
 
 ## Documents
