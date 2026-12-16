@@ -155,6 +155,6 @@ Passe au niveau supérieur après environ 10 séances avec plus de la moitié de
 - **Audio** : à la demande, si un shell est disponible, lis le résumé d'une minute avec la synthèse vocale locale : `say` (macOS), `espeak` (Linux), ou `Add-Type -AssemblyName System.Speech; (New-Object System.Speech.Synthesis.SpeechSynthesizer).Speak("...")` (Windows PowerShell). Si rien n'est disponible, dis-le en une ligne et continue.
 - Pas de vidéo.
 
-## Documents (pas seulement du code)
+## Documents
 
-Même déroulé pour une spec, une doc ou un ADR : niveaux = sections, pari = « quelle section parierais-tu la plus floue ? », duel = incohérences, oublis, ambiguïtés. La fiche du jour porte alors sur l'écriture (ex. « un critère d'acceptation doit être vérifiable »).
+Pour relire une spec, une doc, un ADR ou une procédure, utilise le skill `doc-workout` du même plugin, pensé pour les textes.

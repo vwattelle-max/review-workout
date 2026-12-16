@@ -1,6 +1,6 @@
 # Review Workout
 
-Un skill Claude qui transforme la relecture d'une PR ou d'un document en séance d'entraînement : Claude prépare, rythme et challenge, l'humain relit et décide.
+Deux skills Claude qui transforment la relecture d'une PR (`review-workout`) ou d'un document (`doc-workout`) en séance d'entraînement : Claude prépare, rythme et challenge, l'humain relit et décide.
 
 ## Comment ça marche
 
@@ -20,6 +20,7 @@ Aussi : formats sans jeu (guidé, explique-moi, checklist), **mode coup de mou**
 - « Relis cette PR en mode jeu »
 - « Séance de relecture sur ce diff, format guidé »
 - « Coup de mou, aide-moi à relire cette PR »
+- « Relis ce document en mode jeu » (spec, procédure, ADR, compte rendu)
 - « Surprends-moi » ou « relance » pour une approche inédite
 
 ## Installation
@@ -29,7 +30,7 @@ claude plugin marketplace add vwattelle-max/review-workout
 claude plugin install review-workout@review-workout-marketplace
 ```
 
-Sans marketplace : copier le dossier `skills/review-workout/` dans `~/.claude/skills/`.
+Sans marketplace : copier les dossiers `skills/review-workout/` et `skills/doc-workout/` dans `~/.claude/skills/`.
 
 ## Principes
 
