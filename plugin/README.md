@@ -13,6 +13,12 @@ Une séance de ~20 minutes, comme un programme de fitness :
 
 Pour ne pas lasser : Claude **invente de nouvelles approches** à partir de recettes (contrainte + angle + récompense, ex. « 7 minutes chrono, en attaquant »), garde l'historique pour ne pas se répéter, et l'équipe peut conserver ses approches favorites dans `.review-workout/approches.md`.
 
+Et aussi :
+
+- **Mode express** quand il n'y a que 5 minutes.
+- **Contre-pied** : Claude dit s'il est sûr ou non, et vous marquez des points quand vous le contredisez avec raison.
+- **Bilan utile** : ce qui a vraiment été relu, vos angles morts, un objectif pour la prochaine fois.
+
 Aussi : formats sans jeu (guidé, explique-moi, checklist), **mode coup de mou**, commande **« relance »**, saisons à thème, suivi de progression personnel.
 
 ## Exemples de demandes
@@ -21,6 +27,7 @@ Aussi : formats sans jeu (guidé, explique-moi, checklist), **mode coup de mou**
 - « Séance de relecture sur ce diff, format guidé »
 - « Coup de mou, aide-moi à relire cette PR »
 - « Relis ce document en mode jeu » (spec, procédure, ADR, compte rendu)
+- « Express, j'ai 5 minutes pour cette PR »
 - « Surprends-moi » ou « relance » pour une approche inédite
 
 ## Installation
