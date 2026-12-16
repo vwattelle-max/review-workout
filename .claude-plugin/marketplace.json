@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "review-workout",
-      "source": "./"
+      "source": "./plugin"
     }
   ]
 }

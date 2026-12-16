@@ -30,7 +30,7 @@ claude plugin marketplace add vwattelle-max/review-workout
 claude plugin install review-workout@review-workout-marketplace
 ```
 
-Sans marketplace : copier les dossiers `skills/review-workout/` et `skills/doc-workout/` dans `~/.claude/skills/`.
+Sans marketplace : copier les dossiers `plugin/skills/review-workout/` et `plugin/skills/doc-workout/` dans `~/.claude/skills/`.
 
 ## Principes
 

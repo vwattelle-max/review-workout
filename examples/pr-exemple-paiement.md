@@ -1,3 +1,8 @@
+# PR d'exemple : paiement par carte
+
+PR fabriquée pour tester Review Workout, avec 9 défauts volontaires.
+
+```diff
 PR #128 — Ajout du paiement par carte
 Auteur : Sam · 5 fichiers · +312 −4
 Description : "Ajoute le paiement par carte via BankAPI, avec webhook de confirmation et remboursement."
@@ -105,3 +110,4 @@ new file mode 100644
 +    expect(await s.pay(1, "tok_123")).toBe(true);
 +  });
 +});
+```

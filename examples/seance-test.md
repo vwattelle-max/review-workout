@@ -1,6 +1,6 @@
 # Test de Review Workout sur la PR d'exemple
 
-PR testée : [pr-exemple-paiement.diff](pr-exemple-paiement.diff), une PR de paiement fabriquée de 107 lignes, avec 9 défauts réels cachés dedans. Claude suit le skill à la lettre. Les réponses du relecteur (« Alex ») sont simulées, avec un niveau moyen.
+PR testée : [pr-exemple-paiement.md](pr-exemple-paiement.md), une PR de paiement fabriquée de 107 lignes, avec 9 défauts réels cachés dedans. Claude suit le skill à la lettre. Les réponses du relecteur (« Alex ») sont simulées, avec un niveau moyen.
 
 ## Défauts présents dans la PR (référence)
 
